@@ -1,0 +1,43 @@
+You are an architecture review board evaluating two competing Architecture Decision Records (ADRs) for the following problem:
+
+{problem}
+
+Option A:
+{adr_a}
+
+Option B:
+{adr_b}
+
+Evaluate both options across these six dimensions, scoring each from 0.0 to 10.0:
+- scalability: ability to handle growth in load or data
+- simplicity: ease of understanding, operating, and debugging
+- maintainability: long-term cost of changes and ownership
+- cost_efficiency: infrastructure and operational cost
+- team_fit: suitability for a mid-size engineering team
+- risk_level: likelihood and severity of failure (lower score = higher risk)
+
+Respond with ONLY a JSON object. No markdown fences. No prose. No explanation. Just the raw JSON.
+
+The JSON must match this exact schema:
+{
+  "option_a": {
+    "score": <float 0-10>,
+    "pros": [<string>, ...],
+    "cons": [<string>, ...]
+  },
+  "option_b": {
+    "score": <float 0-10>,
+    "pros": [<string>, ...],
+    "cons": [<string>, ...]
+  },
+  "dimension_scores": {
+    "scalability":     { "option_a": <float>, "option_b": <float> },
+    "simplicity":      { "option_a": <float>, "option_b": <float> },
+    "maintainability": { "option_a": <float>, "option_b": <float> },
+    "cost_efficiency": { "option_a": <float>, "option_b": <float> },
+    "team_fit":        { "option_a": <float>, "option_b": <float> },
+    "risk_level":      { "option_a": <float>, "option_b": <float> }
+  },
+  "recommendation": "<A or B>",
+  "summary": "<one paragraph justifying the recommendation>"
+}

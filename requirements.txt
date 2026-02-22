@@ -1,0 +1,32 @@
+
+# LLM & Agent orchestration
+langchain-ollama
+langgraph
+
+# Web framework
+fastapi
+uvicorn[standard]
+
+# Data validation & config
+pydantic>=2.0
+pydantic-settings
+
+# Database
+sqlmodel
+
+# Logging
+structlog
+
+# HTTP client (for Ollama wrapper + test mocking)
+httpx
+
+# Testing
+pytest
+pytest-asyncio
+respx
+
+# UI
+streamlit
+
+# Code quality
+ruff
