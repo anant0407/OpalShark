@@ -122,7 +122,10 @@ if "result" in st.session_state:
             st.markdown(f"- {c}")
 
     rec = verdict["recommendation"]
+    confidence = verdict.get("confidence", "high")
+    confidence_label = "High confidence (3/3 runs agreed)" if confidence == "high" else "Medium confidence (2/3 runs agreed)"
     st.success(f"**Recommendation: Option {rec}** — {verdict['summary']}")
+    st.caption(f"Verdict confidence: {confidence_label}")
 
     # Dimension scores table
     st.divider()

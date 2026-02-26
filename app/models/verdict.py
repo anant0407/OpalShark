@@ -19,3 +19,4 @@ class Verdict(BaseModel):
     dimension_scores: dict[str, DimensionScore]
     recommendation: Literal["A", "B"]
     summary: str
+    confidence: Literal["high", "medium"] = "high"
